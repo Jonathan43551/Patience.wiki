@@ -2,4 +2,6 @@ Use the left mouse click to use a button or in order to create a block. When the
 
 Sometimes the blocks disappear from the screen because they're too far away from the camera, we can clean up those objects by clicking on the 'CLEAR background blocks' button. Sometimes I don't clear them immediately, I've found that I can slow down the overall frames per second this way to get different visual effects.
 
-I'm working on this game in Unity, I created this simulator because I needed a multi-platform xyz polygon editor for another project I am working on and the problems I have worked through turned into this cool tool.
+You'll find a slider that changes the Y coordinates of the 'Main Camera' and a "home" button that will set the Y coordinates to a specific value, you can modify that specific public variable 'homeYPosition' attached to the 'Main Camera' object in Unity. 
+
+I created this simulator because I needed a multi-platform xyz polygon editor for another project I am working on and the problems I have worked through turned into this cool tool.
