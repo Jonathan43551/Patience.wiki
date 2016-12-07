@@ -1,7 +1,5 @@
-Use the left mouse click to use a button or in order to create a block. When the left mouse button is pressed, a ray is cast from the camera to the cursor and if something collides with that ray, a block is created at the coordinates of that hit point. Left clicking with your cursor on the diagonal bar is a great place to start this experience. The escape key on your keyboard or the in-game button with the 'X' can be pressed to quit this simulator.
+Use the left mouse click to use a button or in order to create a block. When the left mouse button is pressed, a ray is cast from the camera to the cursor and if something collides with that ray, a block is created at the coordinates of that hit point. Left clicking with your cursor on the diagonal bar is a great place to start this experience. The escape key on your keyboard or the in-game button with the word 'Quit' can be pressed to quit this simulator.
 
 Sometimes the blocks disappear from the screen because they're too far away from the camera, we can clean up those objects by clicking on the 'CLEAR background blocks' button. Sometimes I don't clear them immediately, I've found that I can slow down the overall frames per second this way to get different visual effects.
-
-You'll find a slider that changes the Y coordinates of the 'Main Camera' and a "home" button that will set the Y coordinates to a specific value, you can modify that specific public variable 'homeYPosition' attached to the 'Main Camera' object in Unity. 
 
 I created this simulator because I needed a multi-platform xyz polygon editor for another project I am working on and the problems I have worked through turned into this cool tool.
